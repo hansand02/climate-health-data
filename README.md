@@ -2,7 +2,7 @@
 
 This repository publishes climate and health datasets for Chap, including **experimental datasets created using an early version of [Open Geo Service](https://github.com/dhis2/open-geo-service)**.
 
-The **Malawi malaria dataset** is one example. We used Open Geo Service to summarize rainfall by district, then paired those estimates with monthly malaria case counts published by Elling et al. See the [Malawi dataset notes](mwi/README.md) for sources, licences, methods and known limitations.
+The **Malawi malaria dataset** is one example. We used Open Geo Service to summarize rainfall by district, then paired those estimates with monthly malaria case counts published by Elling et al. See the [Malawi dataset notes](malaria/malawi_2005-2023/README.md) for sources, licences, methods and known limitations.
 
 This repository contains **data only**. Its harmonized CSVs, including datasets derived from OpenDengue, can be downloaded and used directly in [Chap](https://chap.dhis2.org). See the [Chap evaluation workflow](https://chap.dhis2.org/chap-modeling-platform/chap-cli/evaluation-workflow) for instructions.
 
